@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vercel API Demo</title>
+</head>
+<body>
+  <h1>Welcome to Sudarshan’s Vercel API Demo</h1>
+  <p>Click below to test the API response:</p>
+  <a href="/api/hello" target="_blank">Test /api/hello</a>
+</body>
+</html>
